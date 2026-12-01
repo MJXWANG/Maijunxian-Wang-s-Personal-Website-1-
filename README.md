@@ -39,7 +39,7 @@ Omni-Reason is the first publication card, under Latest Research immediately abo
 VBVR and the Conference Papers section. It retains its Preprint label and uses
 the same card layout as the other projects, without a separate release notice or
 results paragraph. It uses the public manuscript's `Omni-Reason Team`
-byline and identifies Mark as one of the project leaders; the manuscript's
+byline and labels Mark as `Project lead` / `项目负责人`; the manuscript's
 individual authorship list is explicitly preliminary. Publications are grouped
 into Conference Papers, Preprints, and Workshop Papers. All publication cards use
 the same left-media/right-text layout on desktop and stack media above text on
@@ -100,6 +100,9 @@ Visual Reasoning, Video Generation & World Models, and Cognitively Grounded AI.
   does not imply unrestricted access or a blanket license for every component.
 
 ## Activity log
+
+- 2026-12-02: At Mark's request, changed the Omni-Reason role label to
+  `Project lead` in English and `项目负责人` in Chinese.
 
 - 2026-12-02: Replaced the model-tour thumbnail video with the official release
   film and matching poster used on the Omni-Reason Hugging Face organization card.
