@@ -21,6 +21,8 @@ a shared Jekyll layout.
 | `figs/vbvr_pro_poster.jpg` | Poster frame shown before the VBVR-Pro video loads |
 | `figs/object_permanence.mp4` | Public TOP demonstration video, aligned with Hokin Deng's homepage |
 | `figs/object_permanence_poster.jpg` | TOP poster frame extracted from the demonstration video |
+| `figs/omni_reason.mp4` | Official Omni-Reason model tour, mirrored unchanged from the public model repository |
+| `figs/omni_reason_poster.png` | Official model-tour poster, mirrored unchanged |
 | `archive/` | Retired assets (dated subfolders) |
 
 ## Structure
@@ -33,7 +35,12 @@ saved language preference. Chinese is available through the explicit `/zh/` rout
 and the language switch. Language links work without JavaScript; theme preference
 is still remembered.
 
-Omni-Reason remains a separate, text-only ongoing project. Publications are grouped
+Omni-Reason is the first publication card, under Latest Research immediately above
+VBVR and the Conference Papers section. It retains its Preprint label and uses
+the same card layout as the other projects, without a separate release notice or
+results paragraph. It uses the public manuscript's `Omni-Reason Team`
+byline and identifies Mark as one of the project leaders; the manuscript's
+individual authorship list is explicitly preliminary. Publications are grouped
 into Conference Papers, Preprints, and Workshop Papers. All publication cards use
 the same left-media/right-text layout on desktop and stack media above text on
 phones. Thumbnails use a 16:9 frame without cropping the source. Videos load near
@@ -56,7 +63,49 @@ Visual Reasoning, Video Generation & World Models, and Cognitively Grounded AI.
 - Paper, Website, Code, Data, Model, Benchmark, and Leaderboard destinations match
   the source homepage's TOP card as checked on 2026-10-12.
 
+### Omni-Reason release and media provenance
+
+- Public release: https://huggingface.co/Omni-Reason and
+  https://github.com/hokindeng/omni-reason, checked 2026-12-02.
+- Paper: https://omni-reason.com/paper redirects to
+  https://hokindeng.com/preprint.pdf. The public manuscript gives the team byline
+  on page 1 and lists Mark among six project leaders on page 142. Its author
+  ordering remains preliminary; no individual-order or contribution symbol is
+  inferred for the homepage.
+- Results: 101/170 Main task types passed and 16 held-out Transfer task types
+  passed. The dataset's 340 task types are a separate coverage count.
+- Video: https://huggingface.co/Omni-Reason/Omni-Reason-1/resolve/main/media/showcase/model-tour.mp4
+  (4,463,683 bytes; SHA-256
+  `33b04986f63212b28e2d09e0df77b2210161514f6a4b056ca6bd71a093cc34bd`).
+- Poster: the same public directory's `model-tour-light-poster.png`
+  (780,980 bytes; SHA-256
+  `baf31e5a37bb15aaeaf305efa4a975dd71fe27b6ba6425e139666d7a93a441a7`).
+- Both assets are unchanged source mirrors. The card links the original
+  [media credits and licenses](https://github.com/hokindeng/omni-reason/blob/main/assets/CREDITS.md),
+  including DROID (Alexander Khazatsky et al. and contributors) and SANPO
+  (Google Research, Parallel Domain and contributors), CC BY 4.0, and the
+  project-owned procedural examples. The source describes its model processing,
+  frame extraction, labels and comparison layouts.
+- Data and Bench use the official Platform access-request pages; the homepage
+  does not imply unrestricted access or a blanket license for every component.
+
 ## Activity log
+
+- 2026-12-02: At Mark's follow-up instruction and publication approval, moved
+  Omni-Reason to the first publication position, immediately above VBVR. Matched
+  the existing project-card structure, kept the Preprint badge, and consolidated
+  media credits into the resource links. The standalone announcement and result
+  paragraph were removed for consistency. Prepared the four-file website update
+  for the existing GitHub Pages publication workflow.
+
+- 2026-12-02: Prepared the bilingual Omni-Reason public-release update locally.
+  Replaced the ongoing-only entry with a release notice and a leading Preprints
+  card, official team byline, verified project-lead attribution, Main/Transfer
+  result summary, seven public resource links and the official model-tour media.
+  Existing publication groups, other author lists, theme, language routes and
+  downloadable CV are preserved. Strict bilingual rendering, browser display,
+  release-anchor/language navigation, video playback, local assets and all eight
+  new external destinations passed checks. No commit, push or deployment yet.
 
 - 2026-11-22: Strengthened the CV's three publication group headings with larger
   bold uppercase text and light-gray rules: Conference Papers, Preprints &
