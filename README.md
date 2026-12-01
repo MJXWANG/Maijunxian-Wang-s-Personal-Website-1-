@@ -46,6 +46,12 @@ the same left-media/right-text layout on desktop and stack media above text on
 phones. Thumbnails use a 16:9 frame without cropping the source. Videos load near
 the viewport, and none loads automatically when reduced motion is requested.
 
+Every publication title links directly to its paper destination, matching the
+card's Paper/arXiv resource: eight arXiv abstract pages, the Omni-Reason official
+paper redirect, and the CogSci/eScholarship record for Assessing Perceptual
+Metacognition (`https://escholarship.org/uc/item/6xk941fr`). Project websites remain
+available through the separate Website/Homepage resources and media thumbnails.
+
 Every author list shows at most the first **12 authors** in original order, matching
 the established VBVR preview length. Longer lists expand in place; Mark's position
 does not change this cutoff. Preserve all equal-contribution/advising/corresponding
@@ -100,6 +106,11 @@ Visual Reasoning, Video Generation & World Models, and Cognitively Grounded AI.
   does not imply unrestricted access or a blanket license for every component.
 
 ## Activity log
+
+- 2026-12-02: Made all ten publication titles clickable to their corresponding
+  paper destinations in both languages. Replaced project-homepage title targets
+  with the existing arXiv links, linked previously plain-text titles, and added
+  the verified CogSci/eScholarship paper record for Perceptual Metacognition.
 
 - 2026-12-02: At Mark's request, changed the Omni-Reason role label to
   `Project lead` in English and `项目负责人` in Chinese.
