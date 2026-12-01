@@ -21,8 +21,8 @@ a shared Jekyll layout.
 | `figs/vbvr_pro_poster.jpg` | Poster frame shown before the VBVR-Pro video loads |
 | `figs/object_permanence.mp4` | Public TOP demonstration video, aligned with Hokin Deng's homepage |
 | `figs/object_permanence_poster.jpg` | TOP poster frame extracted from the demonstration video |
-| `figs/omni_reason.mp4` | Official Omni-Reason model tour, mirrored unchanged from the public model repository |
-| `figs/omni_reason_poster.png` | Official model-tour poster, mirrored unchanged |
+| `figs/omni_reason.mp4` | Previous model-tour mirror, retained but no longer used by the homepage |
+| `figs/omni_reason_poster.png` | Previous model-tour poster, retained but no longer used by the homepage |
 | `archive/` | Retired assets (dated subfolders) |
 
 ## Structure
@@ -74,22 +74,38 @@ Visual Reasoning, Video Generation & World Models, and Cognitively Grounded AI.
   inferred for the homepage.
 - Results: 101/170 Main task types passed and 16 held-out Transfer task types
   passed. The dataset's 340 task types are a separate coverage count.
-- Video: https://huggingface.co/Omni-Reason/Omni-Reason-1/resolve/main/media/showcase/model-tour.mp4
+- Current homepage video is the official release film from the
+  [Omni-Reason organization card](https://huggingface.co/Omni-Reason), delivered
+  directly from its public Hugging Face source without editing:
+  https://huggingface.co/spaces/Omni-Reason/README/resolve/main/media/showcase/2026-12-01_omni-reason-official-film.mp4
+  (66,421,544 bytes).
+- Current poster is the same source directory's
+  `2026-12-01_omni-reason-official-film-poster.jpg`
+  (329,938 bytes; 1920×1080). Both official URLs returned HTTP 200 on 2026-12-02.
+- Previous model-tour mirror, retained but unused:
+  https://huggingface.co/Omni-Reason/Omni-Reason-1/resolve/main/media/showcase/model-tour.mp4
   (4,463,683 bytes; SHA-256
   `33b04986f63212b28e2d09e0df77b2210161514f6a4b056ca6bd71a093cc34bd`).
-- Poster: the same public directory's `model-tour-light-poster.png`
+- Previous poster: the same public model directory's `model-tour-light-poster.png`
   (780,980 bytes; SHA-256
   `baf31e5a37bb15aaeaf305efa4a975dd71fe27b6ba6425e139666d7a93a441a7`).
-- Both assets are unchanged source mirrors. The card links the original
+- The two retained model-tour assets are unchanged source mirrors. Their original
   [media credits and licenses](https://github.com/hokindeng/omni-reason/blob/main/assets/CREDITS.md),
   including DROID (Alexander Khazatsky et al. and contributors) and SANPO
   (Google Research, Parallel Domain and contributors), CC BY 4.0, and the
-  project-owned procedural examples. The source describes its model processing,
-  frame extraction, labels and comparison layouts.
+  project-owned procedural examples, are retained here for provenance. The source
+  describes its model processing, frame extraction, labels and comparison layouts.
+  The homepage does not display a Media credits link, per Mark's instruction.
 - Data and Bench use the official Platform access-request pages; the homepage
   does not imply unrestricted access or a blanket license for every component.
 
 ## Activity log
+
+- 2026-12-02: Replaced the model-tour thumbnail video with the official release
+  film and matching poster used on the Omni-Reason Hugging Face organization card.
+  The homepage streams the original official media directly. Removed the visible
+  Media credits link in both languages at Mark's request; the card remains above
+  VBVR with its existing shared styling.
 
 - 2026-12-02: At Mark's follow-up instruction and publication approval, moved
   Omni-Reason to the first publication position, immediately above VBVR. Matched
