@@ -55,6 +55,9 @@ The Metacognition card also omits its duplicate Paper link. All paper titles hav
 a thin persistent underline, with the accent color on hover or keyboard focus,
 so the links remain apparent on touchscreens as well. Project websites remain
 available through the separate Website/Homepage resources and media thumbnails.
+The shared stylesheet URL includes an explicit version (`20261202-title-links`)
+so revisiting the updated page requests the current styles instead of reusing a
+cached stylesheet. Bump this version whenever the stylesheet changes.
 
 Every author list shows at most the first **12 authors** in original order, matching
 the established VBVR preview length. Longer lists expand in place; Mark's position
@@ -110,6 +113,11 @@ Visual Reasoning, Video Generation & World Models, and Cognitively Grounded AI.
   does not imply unrestricted access or a blanket license for every component.
 
 ## Activity log
+
+- 2026-12-02: Added a version to the shared stylesheet URL after Mark reported
+  missing title underlines. The existing open browser page still displayed an
+  earlier homepage; reloading the live site showed all ten underlined title links.
+  The versioned CSS URL also prevents reuse of the previous cached stylesheet.
 
 - 2026-12-02: Removed the Metacognition card's redundant Paper button and added
   thin underlines to all publication titles, with accent-color hover and keyboard
