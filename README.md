@@ -51,7 +51,9 @@ eight arXiv abstract pages, the Omni-Reason official
 paper redirect, and the CogSci/eScholarship record for Assessing Perceptual
 Metacognition (`https://escholarship.org/uc/item/6xk941fr`). Duplicate arXiv links
 below the articles are omitted, including those previously labeled Paper.
-Project websites remain
+The Metacognition card also omits its duplicate Paper link. All paper titles have
+a thin persistent underline, with the accent color on hover or keyboard focus,
+so the links remain apparent on touchscreens as well. Project websites remain
 available through the separate Website/Homepage resources and media thumbnails.
 
 Every author list shows at most the first **12 authors** in original order, matching
@@ -108,6 +110,11 @@ Visual Reasoning, Video Generation & World Models, and Cognitively Grounded AI.
   does not imply unrestricted access or a blanket license for every component.
 
 ## Activity log
+
+- 2026-12-02: Removed the Metacognition card's redundant Paper button and added
+  thin underlines to all publication titles, with accent-color hover and keyboard
+  focus states. Both language routes share the styling and retain their paper
+  destinations.
 
 - 2026-12-02: Removed all eight duplicate arXiv links below publication cards
   in both languages, including the Paper-labeled arXiv links for VBVR-Pro and

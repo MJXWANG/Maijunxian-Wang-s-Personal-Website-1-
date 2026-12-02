@@ -265,8 +265,17 @@ h2 {
 .pub-title a {
   color: inherit;
   border-bottom: none;
+  text-decoration-line: underline;
+  text-decoration-color: var(--muted);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+  transition: color 0.2s, text-decoration-color 0.2s;
 }
-.pub-title a:hover { color: var(--link); }
+.pub-title a:hover,
+.pub-title a:focus-visible {
+  color: var(--link);
+  text-decoration-color: currentColor;
+}
 .venue {
   display: inline-block;
   border-radius: 4px;
