@@ -46,10 +46,12 @@ the same left-media/right-text layout on desktop and stack media above text on
 phones. Thumbnails use a 16:9 frame without cropping the source. Videos load near
 the viewport, and none loads automatically when reduced motion is requested.
 
-Every publication title links directly to its paper destination, matching the
-card's Paper/arXiv resource: eight arXiv abstract pages, the Omni-Reason official
+Every publication title links directly to its paper destination:
+eight arXiv abstract pages, the Omni-Reason official
 paper redirect, and the CogSci/eScholarship record for Assessing Perceptual
-Metacognition (`https://escholarship.org/uc/item/6xk941fr`). Project websites remain
+Metacognition (`https://escholarship.org/uc/item/6xk941fr`). Duplicate arXiv links
+below the articles are omitted, including those previously labeled Paper.
+Project websites remain
 available through the separate Website/Homepage resources and media thumbnails.
 
 Every author list shows at most the first **12 authors** in original order, matching
@@ -106,6 +108,11 @@ Visual Reasoning, Video Generation & World Models, and Cognitively Grounded AI.
   does not imply unrestricted access or a blanket license for every component.
 
 ## Activity log
+
+- 2026-12-02: Removed all eight duplicate arXiv links below publication cards
+  in both languages, including the Paper-labeled arXiv links for VBVR-Pro and
+  Object Permanence. Kept every publication title linked to its paper and
+  preserved the other resource links; removed empty rows and extra separators.
 
 - 2026-12-02: Made all ten publication titles clickable to their corresponding
   paper destinations in both languages. Replaced project-homepage title targets
