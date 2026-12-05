@@ -54,13 +54,15 @@ paper redirect, and the CogSci/eScholarship record for Assessing Perceptual
 Metacognition (`https://escholarship.org/uc/item/6xk941fr`). Duplicate arXiv links
 below the articles are omitted, including those previously labeled Paper.
 The Metacognition and Omni-Reason cards also omit duplicate Paper links.
-Omni-Reason instead includes an X link to Hokin Deng's release announcement.
+Omni-Reason instead includes an X brand-icon link to Hokin Deng's release
+announcement. The inline SVG follows the adjacent resource links' size and color
+and retains a bilingual accessible name.
 VBVR-Pro uses the dated `Preprint · 2026` / `预印本 · 2026` label.
 All paper titles have
 a thin persistent underline, with the accent color on hover or keyboard focus,
 so the links remain apparent on touchscreens as well. Project websites remain
 available through the separate Website/Homepage resources and media thumbnails.
-The shared stylesheet URL includes an explicit version (`20261202-title-links`)
+The shared stylesheet URL includes an explicit version (`20261205-x-icon`)
 so revisiting the updated page requests the current styles instead of reusing a
 cached stylesheet. Bump this version whenever the stylesheet changes.
 
@@ -83,6 +85,12 @@ Visual Reasoning, Video Generation & World Models, and Cognitively Grounded AI.
 
 ### Omni-Reason release and media provenance
 
+- X icon: the unmodified path and viewBox from `logo.svg` in the official
+  [X brand toolkit](https://about.x.com/en/who-we-are/brand-toolkit) logo archive,
+  checked 2026-12-05:
+  https://cdn.sanity.io/files/kjy2lb0k/production/3bb3c110d1f6fc7c759ea7fafa18c4d7e21f380c.zip?dl=x-logo.zip
+  (175,546-byte archive). The fill inherits the site's link color via
+  `currentColor`; no font or remote image is needed to display the icon.
 - Release post: https://x.com/DengHokin/status/2127767777704632418.
   Verified on Hokin Deng's public profile and the post page on 2026-12-05;
   this is the pinned December 1 Omni-Reason announcement shown in Mark's
@@ -124,6 +132,11 @@ Visual Reasoning, Video Generation & World Models, and Cognitively Grounded AI.
   does not imply unrestricted access or a blanket license for every component.
 
 ## Activity log
+
+- 2026-12-05: Replaced the plain X letter with the official vector logo for
+  Omni-Reason's release-post link. Matched the neighboring resource text size,
+  baseline and color, retained the accessible label and link destination, and
+  bumped the stylesheet version so returning visitors receive the icon styling.
 
 - 2026-12-05: Moved Demystifying Video Reasoning immediately before FlipSet
   within Conference Papers in both languages. The section now starts with VBVR,

@@ -353,6 +353,12 @@ h2 {
   font-size: 0.85rem;
 }
 .res a { color: var(--link); }
+.res .resource-icon {
+  display: inline-block;
+  width: 1em;
+  height: 1.0225em;
+  vertical-align: -0.12em;
+}
 .res .sep {
   margin: 0 0.5em;
   opacity: 0.5;
