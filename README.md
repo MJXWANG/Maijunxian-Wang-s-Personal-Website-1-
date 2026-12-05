@@ -38,9 +38,11 @@ is still remembered.
 Omni-Reason is the first publication card, under Latest Research immediately above
 VBVR and the Conference Papers section. It retains its Preprint label and uses
 the same card layout as the other projects, without a separate release notice or
-results paragraph. It uses the public manuscript's `Omni-Reason Team`
-byline and labels Mark as `Project lead` / `项目负责人`; the manuscript's
-individual authorship list is explicitly preliminary. Publications are grouped
+results paragraph. Its 43-author list matches Hokin Deng's homepage as checked
+on 2026-12-05: Mark is first, Hokin is last, and no contribution symbols are
+added. Mark's name is emphasized; the first 12 authors appear before the
+expand/collapse control. The introductory paragraph retains Mark's project-lead
+description. Publications are grouped
 into Conference Papers, Preprints, and Workshop Papers. All publication cards use
 the same left-media/right-text layout on desktop and stack media above text on
 phones. Thumbnails use a 16:9 frame without cropping the source. Videos load near
@@ -81,10 +83,12 @@ Visual Reasoning, Video Generation & World Models, and Cognitively Grounded AI.
 - Public release: https://huggingface.co/Omni-Reason and
   https://github.com/hokindeng/omni-reason, checked 2026-12-02.
 - Paper: https://omni-reason.com/paper redirects to
-  https://hokindeng.com/preprint.pdf. The public manuscript gives the team byline
-  on page 1 and lists Mark among six project leaders on page 142. Its author
-  ordering remains preliminary; no individual-order or contribution symbol is
-  inferred for the homepage.
+  https://hokindeng.com/preprint.pdf. The release manuscript checked on 2026-12-02
+  used a team byline on page 1 and a preliminary list of individuals on page 142.
+- Current homepage author source: https://hokindeng.com/, checked 2026-12-05.
+  Its Omni-Reason card lists 43 individuals, from Maijunxian Wang to Hokin Deng,
+  without contribution superscripts. The homepage follows that exact order at
+  Mark's request; no equal-contribution or corresponding-author role is inferred.
 - Results: 101/170 Main task types passed and 16 held-out Transfer task types
   passed. The dataset's 340 task types are a separate coverage count.
 - Current homepage video is the official release film from the
@@ -113,6 +117,12 @@ Visual Reasoning, Video Generation & World Models, and Cognitively Grounded AI.
   does not imply unrestricted access or a blanket license for every component.
 
 ## Activity log
+
+- 2026-12-05: Replaced Omni-Reason's team/role byline with Hokin Deng's current
+  43-author list in the same order, emphasizing Mark's name and using the shared
+  first-12 preview with bilingual expand/collapse controls. Retained the
+  project-lead statement in the introduction and the existing title, media,
+  resource links, and publication order.
 
 - 2026-12-02: Added a version to the shared stylesheet URL after Mark reported
   missing title underlines. The existing open browser page still displayed an
