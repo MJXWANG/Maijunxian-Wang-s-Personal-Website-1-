@@ -53,7 +53,10 @@ eight arXiv abstract pages, the Omni-Reason official
 paper redirect, and the CogSci/eScholarship record for Assessing Perceptual
 Metacognition (`https://escholarship.org/uc/item/6xk941fr`). Duplicate arXiv links
 below the articles are omitted, including those previously labeled Paper.
-The Metacognition card also omits its duplicate Paper link. All paper titles have
+The Metacognition and Omni-Reason cards also omit duplicate Paper links.
+Omni-Reason instead includes an X link to Hokin Deng's release announcement.
+VBVR-Pro uses the dated `Preprint · 2026` / `预印本 · 2026` label.
+All paper titles have
 a thin persistent underline, with the accent color on hover or keyboard focus,
 so the links remain apparent on touchscreens as well. Project websites remain
 available through the separate Website/Homepage resources and media thumbnails.
@@ -80,6 +83,10 @@ Visual Reasoning, Video Generation & World Models, and Cognitively Grounded AI.
 
 ### Omni-Reason release and media provenance
 
+- Release post: https://x.com/DengHokin/status/2127767777704632418.
+  Verified on Hokin Deng's public profile and the post page on 2026-12-05;
+  this is the pinned December 1 Omni-Reason announcement shown in Mark's
+  original screenshot. The card's X resource opens this post directly.
 - Public release: https://huggingface.co/Omni-Reason and
   https://github.com/hokindeng/omni-reason, checked 2026-12-02.
 - Paper: https://omni-reason.com/paper redirects to
@@ -117,6 +124,10 @@ Visual Reasoning, Video Generation & World Models, and Cognitively Grounded AI.
   does not imply unrestricted access or a blanket license for every component.
 
 ## Activity log
+
+- 2026-12-05: Replaced Omni-Reason's duplicate Paper resource with an X link to
+  Hokin Deng's verified release post, retaining paper access through the title.
+  Added the 2026 year to VBVR-Pro's preprint badge in both languages.
 
 - 2026-12-05: Replaced Omni-Reason's team/role byline with Hokin Deng's current
   43-author list in the same order, emphasizing Mark's name and using the shared
