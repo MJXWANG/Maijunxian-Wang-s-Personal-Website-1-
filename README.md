@@ -125,6 +125,10 @@ Visual Reasoning, Video Generation & World Models, and Cognitively Grounded AI.
 
 ## Activity log
 
+- 2026-12-05: Moved Demystifying Video Reasoning immediately before FlipSet
+  within Conference Papers in both languages. The section now starts with VBVR,
+  Demystifying Video Reasoning, and FlipSet; individual card contents are intact.
+
 - 2026-12-05: Replaced Omni-Reason's duplicate Paper resource with an X link to
   Hokin Deng's verified release post, retaining paper access through the title.
   Added the 2026 year to VBVR-Pro's preprint badge in both languages.
