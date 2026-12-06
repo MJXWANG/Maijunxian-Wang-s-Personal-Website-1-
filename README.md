@@ -16,7 +16,7 @@ a shared Jekyll layout.
 | `assets/site.css` | Responsive layout, themes, publication cards, and accessibility styles |
 | `assets/site.js` | Theme preference, email copy, lazy video loading, author expansion, and image lightbox |
 | `Maijunxian_Wang.jpg` | Profile photo |
-| `Maijunxian_Wang_CV.pdf` | Two-page English research CV, updated 2026-11-22 with Omni-Reason as a manuscript in preparation and clearer publication group headings |
+| `Maijunxian_Wang_CV.pdf` | Two-page English research CV, content version 2026-11-30, synchronized unchanged on 2026-12-06; Omni-Reason Preprint with paper link, VBVR-Pro Core contributor marker, and Berkeley start Fall 2025 |
 | `figs/vbvr_pro.mp4` | Lightweight VBVR-Pro publication video used on the homepage |
 | `figs/vbvr_pro_poster.jpg` | Poster frame shown before the VBVR-Pro video loads |
 | `figs/object_permanence.mp4` | Public TOP demonstration video, aligned with Hokin Deng's homepage |
@@ -132,6 +132,16 @@ Visual Reasoning, Video Generation & World Models, and Cognitively Grounded AI.
   does not imply unrestricted access or a blanket license for every component.
 
 ## Activity log
+
+- 2026-12-06: Synchronized the approved 2026-11-30 two-page CV to the existing
+  Resume download, copying the verified source PDF byte for byte without editing
+  or rebuilding it. Source copies match exactly: 221,740 bytes, SHA-256
+  `b8f964d31872e3d3b95a8de2abc9804db9835a88451a97e751e4ae3dd30cdfb8`.
+  Only this README and the PDF are included in the publication; homepage content,
+  layout, assets, and the normal Resume URL are unchanged. The previous 220,804-byte
+  PDF (SHA-256 `c365cc39001bad7e13de77d63f76f5b9439486953eb716a0aeee8517cd7d32b9`)
+  was verified against the live download and is recoverable from commit
+  `0817a3ef8e6044e92ede564def9d12e94000e08c` at `Maijunxian_Wang_CV.pdf`.
 
 - 2026-12-05: Replaced the plain X letter with the official vector logo for
   Omni-Reason's release-post link. Matched the neighboring resource text size,
