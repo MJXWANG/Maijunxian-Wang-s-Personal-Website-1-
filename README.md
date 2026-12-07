@@ -42,7 +42,8 @@ results paragraph. Its 43-author list matches Hokin Deng's homepage as checked
 on 2026-12-05: Mark is first, Hokin is last, and no contribution symbols are
 added. Mark's name is emphasized; the first 12 authors appear before the
 expand/collapse control. The introductory paragraph retains Mark's project-lead
-description. Publications are grouped
+description and names Hokin Deng as his research mentor, linking to Hokin's
+homepage in both languages. Publications are grouped
 into Conference Papers, Preprints, and Workshop Papers. All publication cards use
 the same left-media/right-text layout on desktop and stack media above text on
 phones. Thumbnails use a 16:9 frame without cropping the source. Videos load near
@@ -132,6 +133,13 @@ Visual Reasoning, Video Generation & World Models, and Cognitively Grounded AI.
   does not imply unrestricted access or a blanket license for every component.
 
 ## Activity log
+
+- 2026-12-07: Added the approved research-mentor introduction and link to
+  `https://hokindeng.com/` in English and Chinese, retaining Mark's Omni-Reason
+  project-lead statement. Only the shared introduction and this README changed;
+  publication cards, styling, and the downloadable CV are unchanged. The prior
+  introduction is recoverable from commit
+  `a8dc90eef68009b801a6a6150d9b51d5de88f1a9` at `_layouts/home.html`.
 
 - 2026-12-06: Synchronized the approved 2026-11-30 two-page CV to the existing
   Resume download, copying the verified source PDF byte for byte without editing
